@@ -27,10 +27,6 @@ Sou apaixonado por tecnologia, resolução de problemas e por criar fluxos que f
 ![Make](https://img.shields.io/badge/Make-000000?style=for-the-badge&logo=make&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
 
-###  Meus Status no GitHub
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=fpcomuvisual-dot&theme=radical)](https://git.io/streak-stats)
-
 ###  Como me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabricio-pena-moura-96b29a384)
