@@ -29,10 +29,7 @@ Sou apaixonado por tecnologia, resolução de problemas e por criar fluxos que f
 
 ###  Meus Status no GitHub
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fpcomuvisual-dot&show_icons=true&theme=radical&v=1"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fpcomuvisual-dot&layout=compact&theme=radical&v=1"/>
-</div>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=fpcomuvisual-dot&theme=radical)](https://git.io/streak-stats)
 
 ###  Como me encontrar
 
