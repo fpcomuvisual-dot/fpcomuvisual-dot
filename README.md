@@ -1,6 +1,6 @@
 # Olá! Eu sou o Fabrício Pena de Moura 👋
 
-🎓 **Estudante de Computação** | 💻 **Desenvolvedor & Entusiasta em Automações**
+🎓 **Estudante de Engenharia da Computação da UNIVESP** | 💻 **Desenvolvedor & Entusiasta em Automações**
 
 Sou apaixonado por tecnologia, resolução de problemas e por criar fluxos que facilitam o dia a dia. Atualmente, busco uma oportunidade de **Estágio em TI** para aplicar meus conhecimentos na prática e continuar evoluindo.
 
